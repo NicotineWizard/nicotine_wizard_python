@@ -17,4 +17,4 @@ for animal in animals:
     print(f"{animals[1].title()}, is a short haired animal")
     print(f"{animals[2].title()}, is a fast animal")
 
-print(f"Each of these {animals[0].title()}, {animals[1].title()} and {animals[2].title()}, are quadrupeds")
+print(f"Each of these animals {animals[0].title()}, {animals[1].title()} and {animals[2].title()}, are quadrupeds")
