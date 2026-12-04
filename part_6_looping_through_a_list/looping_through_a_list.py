@@ -4,12 +4,12 @@ magicians = ["alice", "david", "carolina"]
 for magicians in magicians:
     print(magicians)
 
-
+print("-------------------------------------------------------------------")
 # Printed message for each dog!
 
 dog_tricks = ["rufus", "freddie", "spot", "patch"]
 for dog_tricks in dog_tricks:
-    print(f"{dog_tricks.title()}, that was a good trick!")
+    print(f"{dog_tricks.title()}, that was a good trick!\n")
 
 
 # Add another printed message with \n
